@@ -11,4 +11,5 @@
 *.iml
 
 # Vscode files
-.vscode
+config.bat
+node_modules
